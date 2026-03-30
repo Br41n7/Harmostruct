@@ -1,0 +1,7 @@
+{
+  "name": "Harmostruct Company",
+  "description": "Harmostruct Company - Integrated Construction and Engineering Solutions. Professional Civil, Electrical, and Mechanical Engineering Services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
